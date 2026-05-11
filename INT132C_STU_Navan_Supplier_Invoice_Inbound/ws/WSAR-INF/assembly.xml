@@ -139,6 +139,8 @@ props['pValidateMode']:@{props['pValidateMode']}&#xD;
                         <cc:message-content/>
                     </cc:message>
                 </cc:write>
+                <cc:copy id="Copy"/>
+                <cc:store id="Store"/>
             </cc:steps>
             <cc:send-error id="SendError" routes-to="PutIntegrationMessage02"/>
         </cc:async-mediation>
